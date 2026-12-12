@@ -62,27 +62,29 @@ hlt
 Org 100h
 Mov ax, [1100h]
 Mov bx, [1102h]
-mul bx
+Mul bx
 Mov [1200h], ax
-hlt
+Mov [1202h], dx
+ret
 ```
 ### Output  
-<img width="1920" height="1080" alt="Screenshot 2026-12-02 142852" src="https://github.com/user-attachments/assets/86eeacd6-5e6b-4a6d-b290-ca1120236c56" />
 
+<img width="868" height="505" alt="image" src="https://github.com/user-attachments/assets/1c114875-3911-4fc3-83f5-c86871dd3b1b" />
 
 
 ### Division 
 ```
 Org 100h
-Mov ax, [1100h]
-Mov bx, [1102h]
-mul bx
-Mov [1200h], ax
-hlt
+Mov bx, [1100h]
+Mov cx, [1102h]
+And bx,cx
+ret
 ```
 
 ### Output  
-<img width="1920" height="1080" alt="Screenshot 2026-12-02 142950" src="https://github.com/user-attachments/assets/5dc0420a-a881-484f-bc1d-023ddad73aac" />
+
+<img width="872" height="527" alt="image" src="https://github.com/user-attachments/assets/850dbcc2-3110-4b53-8683-fe6babc32881" />
+
 
 ## Programs for logical operations :
 
