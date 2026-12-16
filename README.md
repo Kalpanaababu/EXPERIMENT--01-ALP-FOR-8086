@@ -1,7 +1,11 @@
 # EXPERIMENT--01-ALP-FOR-8086
-Name : KALPANAA BABU TM
+# Name : KALPANAA BABU TM
+# Roll no : 212224230112
+# Date of experiment : 11/12/2026
 
-Roll no : 2122242430112
+
+
+
 
 ## Aim: To Write and execute ALP on fundamental arithmetic and logical operations
 ## Components required: 8086  emulator 
@@ -11,8 +15,10 @@ Running The Emulator (emu8086) Intro 8086 Microprocessor Emulator, also known as
 
  ## Running the Emulator :
 1.	Download and install emu8086 (www.emu8086.com) It is usually installed in C:\EMU8086 subfolder in the “Windows” directory
-2.	Run  emu8086 icon (on the desktop or in the c:\EMU8086 folder of window) It has green color 
-3.	write the code for the appropriate program for ADDITION,SUBTRACTION, MULTIPLICATION,  DIVISION operations 
+2.	  Run  emu8086 icon (on the desktop or in the c:\EMU8086 folder of window) It has green color 
+ 
+ 
+3.		write the code for the appropriate program for ADDITION,SUBTRACTION, MULTIPLICATION,  DIVISION operations 
 
 4.	 Compile the program and check for the errors 
 5.	Run (once there is no syntax error) 
@@ -71,143 +77,170 @@ Running The Emulator (emu8086) Intro 8086 Microprocessor Emulator, also known as
 
 ## Programs for arithmetic  operations
 
-## Addition 
+## Addition  of 16 bit ALP 
+
+```asm
+ORG 100H
+MOV AX, [1000H]
+MOV BX, [1002H]
+ADD AX, BX
+MOV [1004H], AX
+HLT
 ```
-Org 100h
-Mov ax, [1100h]
-Mov bx, [1102h]
-add ax,bx                 
-Mov [1200h], ax
-Mov [1202h], dx
-hlt
-```
+
 
 
 ## Output  
+<img width="1916" height="1046" alt="image" src="https://github.com/user-attachments/assets/4ad265ed-a8d4-47a9-a0db-f7703884c2e3" />
 
- <img width="1917" height="1140" alt="Screenshot 2026-11-30 194105" src="https://github.com/user-attachments/assets/e58c299e-e212-4655-b0dc-bc4736c7eee5" />
 
-## Subtraction 
+
+ 
+## Subtraction   of 16 bit numbers  ALP 
+
+```asm
+ORG 100H
+MOV AX, [1000H]
+MOV BX, [1002H]
+SUB AX, BX
+MOV [1004H], AX
+HLT
 ```
-Org 100h
-Mov ax, [1100h]
-Mov bx, [1102h]
-sub ax,bx                 
-Mov [1200h], ax
-Mov [1202h], dx
-hlt
-```
-## Output 
+ 
+## Output  
 
-<img width="1917" height="1140" alt="Screenshot 2026-11-30 194229" src="https://github.com/user-attachments/assets/f28dac56-2d22-466d-baa4-5546fcc9a538" />
-
+<img width="1917" height="1042" alt="image" src="https://github.com/user-attachments/assets/e40fd163-0c66-451d-907e-aebe20901f7a" />
 
 ## Multiplication alp 
-```
-Org 100h
-Mov ax, [1100h]
-Mov bx, [1102h]
-mul bx                 
-Mov [1200h], ax
-Mov [1202h], dx
-hlt
-```
 
-## Output  
+```asm
+ORG 100H
+MOV AX, [1000H]
+MOV BX, [1002H]
+MUL BX
+MOV [1004H], AX
+MOV [1006H], DX
+HLT
+```
+ ## Output  
+ 
+<img width="1917" height="1091" alt="image" src="https://github.com/user-attachments/assets/5f1a1958-025a-477a-b7be-e40dcb809695" />
 
-<img width="1917" height="1140" alt="Screenshot 2026-11-30 200020" src="https://github.com/user-attachments/assets/30f6feab-6c9c-4216-9a83-c4e8642714c8" />
+<img width="1917" height="1082" alt="image" src="https://github.com/user-attachments/assets/d57b5aaf-9e47-498d-b991-5226c80bc05b" />
 
 
 ## Division alp 
-```
-Org 100h
-Mov ax, [1100h]
-Mov bx, [1102h]
-div bx                 
-Mov [1200h], ax
-Mov [1202h], dx
-hlt
-```
 
+```asm
+ORG 100H
+MOV AX, [1000H]
+MOV BX, [1002H]
+XOR DX, DX
+DIV BX
+MOV [1004H], AX
+MOV [1006H], DX
+HLT
+```
 
 ## Output  
 
-<img width="1917" height="1146" alt="Screenshot 2026-11-30 193641" src="https://github.com/user-attachments/assets/31a5ca53-f009-482e-9538-f71735158b6b" />
+<img width="1917" height="1083" alt="image" src="https://github.com/user-attachments/assets/bfd7ba8b-52f5-4988-9c21-faa84b3755a6" />
 
 
-## Programs for Logical  operations
 
-### AND
-```
-org 100h
-MOV BX, 5555H
-MOV CX, 6666H
+## AND Operation of 16 bit numbers ALP
+
+```asm
+ORG 100H
+MOV BX, 0005H
+MOV CX, 0003H
 AND BX, CX
-hlt
+HLT
 ```
-<img width="1917" height="1140" alt="image" src="https://github.com/user-attachments/assets/f376e8c0-489c-40ff-8bd1-29cea9785bdb" />
+## Output
+<img width="1917" height="1080" alt="image" src="https://github.com/user-attachments/assets/1a79b376-d367-4073-9790-d99be0c077f3" />
 
-
-### NAND
+## NAND Operation of 16 bit numbers ALP
 ```
-org 100h
-MOV BX, 5555H
-MOV CX, 6666H
+ORG 100H
+MOV BX, 0005H
+MOV CX, 0003H
 AND BX, CX
 NOT BX
-hlt
+HLT
 ```
-<img width="1917" height="1140" alt="image" src="https://github.com/user-attachments/assets/62e508a9-7e78-4e26-b1af-1dacbc4f3531" />
+## Output
+<img width="1917" height="1072" alt="image" src="https://github.com/user-attachments/assets/d19fd7a6-c47d-4bff-91f3-0f7a60cc7628" />
 
-### OR
-```
-org 100h
-MOV BX, 5555H
-MOV CX, 6666H
+## OR Operation of 16 bit numbers ALP
+
+```asm
+ORG 100H
+MOV BX, 0005H
+MOV CX, 0003H
 OR BX, CX
-hlt
+HLT
 ```
+## Output
 
-<img width="1917" height="1130" alt="image" src="https://github.com/user-attachments/assets/da210e83-55e0-4cf7-a80e-f4104af67baf" />
+<img width="1917" height="1067" alt="image" src="https://github.com/user-attachments/assets/ac220774-89e4-4be7-b012-3139571c5c2f" />
 
-### NOR
+
+## NOR Operation of 16 bit numbers ALP
 ```
-org 100h
-MOV BX, 5555H
-MOV CX, 6666H
+ORG 100H
+MOV BX, 0005H
+MOV CX, 0003H
 OR BX, CX
 NOT BX
-hlt
+HLT
 ```
-<img width="1917" height="1140" alt="image" src="https://github.com/user-attachments/assets/473ec0b9-b5f1-4be7-9ea8-48f9d0b4e900" />
+## Output
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/78a275e2-3c89-4d79-8d58-dc66f3674b00" />
 
+## XOR Operation of 16 bit numbers ALP
 
-### EX-OR
-```
-org 100h
-MOV BX, 5555H
-MOV CX, 6666H
+```asm
+ORG 100H
+MOV BX, 0005H
+MOV CX, 0003H
 XOR BX, CX
-hlt
+HLT
 ```
 
-<img width="1917" height="1142" alt="image" src="https://github.com/user-attachments/assets/2f9cdaf8-324f-4c82-bbf6-7bcc14aeadff" />
+## Output
 
-### EX-NOR
-```
-org 100h
-MOV BX, 5555H
-MOV CX, 6666H
+<img width="1917" height="1067" alt="image" src="https://github.com/user-attachments/assets/581c16bb-324f-4bbc-88ac-d2caff9dc6a2" />
+
+
+## EX-NOR Operation of 16 bit numbers ALP
+
+```asm
+ORG 100H
+MOV BX, 0005H
+MOV CX, 0003H
 XOR BX, CX
 NOT BX
-hlt
+HLT
 ```
 
-<img width="1917" height="1135" alt="image" src="https://github.com/user-attachments/assets/10177272-e595-4ea8-9fc0-17d40193222a" />
+## Output
+<img width="1917" height="1066" alt="image" src="https://github.com/user-attachments/assets/85d4de98-5c79-40b8-be9f-77a44edfb3c9" />
+
+
+## Validation
+
+<img width="1127" height="1600" alt="image" src="https://github.com/user-attachments/assets/e0617867-34ee-4ef8-9e4f-85c5478bafb2" />
+
+
+<img width="1144" height="1600" alt="image" src="https://github.com/user-attachments/assets/77a4701d-8be3-418a-9049-65bb42f84c3c" />
+
+
+
 
 ## Result :
-Thus, the program has been executed successfully.
-
+ 
+The execution of ALP on fundamental arithmetic and logical operations is completed successfully.
 
 
 
